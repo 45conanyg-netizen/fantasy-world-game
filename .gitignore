@@ -1,0 +1,47 @@
+# Godot-generated cache and editor-local settings
+.godot/
+.mono/
+.import/
+export_templates/
+feature_profiles/
+text_editor_themes/
+
+# Build outputs and diagnostics
+/release/
+/build/
+/dist/
+/export/
+*.exe
+*.pck
+*.tmp
+*.temp
+*.log
+*.dmp
+
+# Local tooling and OS files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Secrets and private local saves
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.keystore
+*.crt
+*.cer
+*.bak
+voyage*.json
+preferences.cfg
+settings.cfg
+/saves/
+/user/

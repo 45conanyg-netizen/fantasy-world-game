@@ -1,0 +1,3653 @@
+{
+  "items": {
+    "sword": {
+      "name": "潮汐短剑",
+      "slot": "武器",
+      "stats": {
+        "atk": 3
+      },
+      "price": 12,
+      "rarity": "普通",
+      "attack": {
+        "cd": 0.32,
+        "reach": 47,
+        "mult": 1,
+        "shot": "",
+        "mp": 0,
+        "size": 1,
+        "grip": [
+          -9.2,
+          9.4
+        ]
+      },
+      "icon": "res://assets/items/sword_painted.png",
+      "sell": 6,
+      "source": "灯亭小铺"
+    },
+    "helm": {
+      "name": "贝壳守望盔",
+      "slot": "头盔",
+      "stats": {
+        "def": 1,
+        "mp": 4
+      },
+      "price": 8,
+      "rarity": "普通",
+      "icon": "res://assets/items/helm.png",
+      "sell": 4,
+      "source": "灯亭小铺、陶壳寄客"
+    },
+    "coat": {
+      "name": "潮汐旅者衣",
+      "slot": "衣服",
+      "stats": {
+        "def": 2,
+        "hp": 8
+      },
+      "price": 14,
+      "rarity": "优秀",
+      "icon": "res://assets/items/coat.png",
+      "sell": 7,
+      "source": "灯亭小铺"
+    },
+    "glove": {
+      "name": "缆索护手",
+      "slot": "手套",
+      "stats": {
+        "str": 2
+      },
+      "price": 10,
+      "rarity": "普通",
+      "icon": "res://assets/items/glove.png",
+      "sell": 5,
+      "source": "灯亭小铺、藻灯灵"
+    },
+    "boot": {
+      "name": "滩行短靴",
+      "slot": "鞋子",
+      "stats": {
+        "dex": 2
+      },
+      "price": 10,
+      "rarity": "优秀",
+      "icon": "res://assets/items/boot.png",
+      "sell": 5,
+      "source": "灯亭小铺、金壳巡哨"
+    },
+    "pearl": {
+      "name": "海妖之泪",
+      "slot": "饰品",
+      "stats": {
+        "int": 3,
+        "mp": 12,
+        "atk": 3
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "icon": "res://assets/items/pearl.png",
+      "sell": 25,
+      "source": "潮汐女仆"
+    },
+    "blade": {
+      "name": "青鳞阔剑",
+      "slot": "武器",
+      "stats": {
+        "atk": 7
+      },
+      "price": 32,
+      "rarity": "稀有",
+      "attack": {
+        "cd": 0.43,
+        "reach": 52,
+        "mult": 1.12,
+        "shot": "",
+        "mp": 0,
+        "size": 1.2,
+        "grip": [
+          -8.7,
+          9.7
+        ]
+      },
+      "icon": "res://assets/items/blade_painted.png",
+      "sell": 16,
+      "source": "灯亭小铺"
+    },
+    "salve": {
+      "name": "珍珠回复药水",
+      "slot": "消耗品",
+      "stats": {
+        "heal": 50
+      },
+      "price": 5,
+      "rarity": "普通",
+      "icon": "res://assets/items/salve.png",
+      "sell": 2,
+      "source": "灯亭小铺、铃泡团"
+    },
+    "spear": {
+      "name": "珊瑚长枪",
+      "slot": "武器",
+      "stats": {
+        "atk": 5,
+        "dex": 1
+      },
+      "price": 24,
+      "rarity": "优秀",
+      "attack": {
+        "cd": 0.49,
+        "reach": 82,
+        "mult": 1.08,
+        "shot": "",
+        "mp": 0,
+        "size": 1.7,
+        "grip": [
+          -3.1,
+          2.9
+        ]
+      },
+      "icon": "res://assets/items/spear_painted.png",
+      "sell": 12,
+      "source": "灯亭小铺"
+    },
+    "staff": {
+      "name": "深蓝潮杖",
+      "slot": "武器",
+      "stats": {
+        "int": 5,
+        "mp": 8
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "attack": {
+        "cd": 0.55,
+        "reach": 225,
+        "mult": 1.2,
+        "shot": "magic",
+        "mp": 2,
+        "size": 1.25,
+        "grip": [
+          -2.5,
+          1.5
+        ]
+      },
+      "icon": "res://assets/items/staff_painted.png",
+      "sell": 25,
+      "source": "潮汐女仆"
+    },
+    "bow": {
+      "name": "海风长弓",
+      "slot": "武器",
+      "stats": {
+        "atk": 3,
+        "dex": 3
+      },
+      "price": 26,
+      "rarity": "稀有",
+      "attack": {
+        "cd": 0.44,
+        "reach": 285,
+        "mult": 1,
+        "shot": "arrow",
+        "mp": 0,
+        "size": 1.15,
+        "grip": [
+          -7.6,
+          -2.4
+        ]
+      },
+      "icon": "res://assets/items/bow_painted.png",
+      "sell": 13,
+      "source": "灯亭小铺"
+    },
+    "axe": {
+      "name": "玄潮战斧",
+      "slot": "武器",
+      "stats": {
+        "atk": 10,
+        "str": 2
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "attack": {
+        "cd": 0.84,
+        "reach": 54,
+        "mult": 1.8,
+        "shot": "",
+        "mp": 0,
+        "size": 1.25,
+        "grip": [
+          -6.5,
+          3.3
+        ]
+      },
+      "icon": "res://assets/items/axe_painted.png",
+      "sell": 25,
+      "source": "潮汐女仆"
+    },
+    "coral": {
+      "name": "珊瑚鳞甲",
+      "slot": "衣服",
+      "stats": {
+        "def": 5,
+        "hp": 15
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "icon": "res://assets/items/coral.png",
+      "sell": 25,
+      "source": "潮汐女仆"
+    },
+    "mist": {
+      "name": "海雾轻盔",
+      "slot": "头盔",
+      "stats": {
+        "def": 2,
+        "dex": 2
+      },
+      "price": 16,
+      "rarity": "优秀",
+      "icon": "res://assets/items/mist.png",
+      "sell": 8,
+      "source": "灯亭小铺"
+    },
+    "crystal": {
+      "name": "深海蓝晶",
+      "slot": "素材",
+      "stats": {},
+      "price": 0,
+      "sell": 7,
+      "rarity": "优秀",
+      "icon": "res://assets/items/crystal.png",
+      "source": "藻灯灵"
+    },
+    "salt": {
+      "name": "海盐结晶",
+      "slot": "素材",
+      "stats": {},
+      "price": 0,
+      "sell": 3,
+      "rarity": "普通",
+      "icon": "res://assets/items/salt.png",
+      "source": "铃泡团"
+    },
+    "crest": {
+      "name": "潮汐徽记",
+      "slot": "饰品",
+      "stats": {
+        "def": 2,
+        "luk": 2
+      },
+      "price": 0,
+      "sell": 10,
+      "rarity": "稀有",
+      "icon": "res://assets/items/crest.png",
+      "source": "金壳巡哨"
+    },
+    "c2_sword0": {
+      "name": "绯月刺剑",
+      "slot": "武器",
+      "stats": {
+        "atk": 5
+      },
+      "price": 0,
+      "sell": 4,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_sword0.png",
+      "source": "夜翼蝙蝠",
+      "attack": {
+        "cd": 0.32,
+        "reach": 47,
+        "mult": 1,
+        "shot": "",
+        "mp": 0,
+        "size": 1,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_sword1": {
+      "name": "暗蔷礼剑",
+      "slot": "武器",
+      "stats": {
+        "atk": 7
+      },
+      "price": 0,
+      "sell": 6,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_sword1.png",
+      "source": "血影犬",
+      "attack": {
+        "cd": 0.33,
+        "reach": 49,
+        "mult": 1,
+        "shot": "",
+        "mp": 0,
+        "size": 1,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_sword2": {
+      "name": "夜宴长刃",
+      "slot": "武器",
+      "stats": {
+        "atk": 9
+      },
+      "price": 0,
+      "sell": 8,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_sword2.png",
+      "source": "重甲夜卫",
+      "attack": {
+        "cd": 0.34,
+        "reach": 51,
+        "mult": 1,
+        "shot": "",
+        "mp": 0,
+        "size": 1,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_spear0": {
+      "name": "蝠翼长枪",
+      "slot": "武器",
+      "stats": {
+        "atk": 5
+      },
+      "price": 0,
+      "sell": 4,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_spear0.png",
+      "source": "黑羽渡鸦",
+      "attack": {
+        "cd": 0.49,
+        "reach": 82,
+        "mult": 1.08,
+        "shot": "",
+        "mp": 0,
+        "size": 1.7,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_spear1": {
+      "name": "血月尖矛",
+      "slot": "武器",
+      "stats": {
+        "atk": 7
+      },
+      "price": 0,
+      "sell": 6,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_spear1.png",
+      "source": "暗血术士",
+      "attack": {
+        "cd": 0.51,
+        "reach": 84,
+        "mult": 1.08,
+        "shot": "",
+        "mp": 0,
+        "size": 1.7,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_spear2": {
+      "name": "黑棘骑枪",
+      "slot": "武器",
+      "stats": {
+        "atk": 9
+      },
+      "price": 0,
+      "sell": 8,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_spear2.png",
+      "source": "诅咒侍从",
+      "attack": {
+        "cd": 0.52,
+        "reach": 86,
+        "mult": 1.08,
+        "shot": "",
+        "mp": 0,
+        "size": 1.7,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_staff0": {
+      "name": "夜鸦秘杖",
+      "slot": "武器",
+      "stats": {
+        "atk": 5
+      },
+      "price": 0,
+      "sell": 4,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_staff0.png",
+      "source": "夜翼蝙蝠",
+      "attack": {
+        "cd": 0.55,
+        "reach": 225,
+        "mult": 1.2,
+        "shot": "magic",
+        "mp": 2,
+        "size": 1.25,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_staff1": {
+      "name": "暗血仪杖",
+      "slot": "武器",
+      "stats": {
+        "atk": 7
+      },
+      "price": 0,
+      "sell": 6,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_staff1.png",
+      "source": "血影犬",
+      "attack": {
+        "cd": 0.57,
+        "reach": 227,
+        "mult": 1.2,
+        "shot": "magic",
+        "mp": 2,
+        "size": 1.25,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_staff2": {
+      "name": "绯影咏月杖",
+      "slot": "武器",
+      "stats": {
+        "atk": 9
+      },
+      "price": 0,
+      "sell": 8,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_staff2.png",
+      "source": "重甲夜卫",
+      "attack": {
+        "cd": 0.59,
+        "reach": 229,
+        "mult": 1.2,
+        "shot": "magic",
+        "mp": 2,
+        "size": 1.25,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_bow0": {
+      "name": "暮鸦长弓",
+      "slot": "武器",
+      "stats": {
+        "atk": 5
+      },
+      "price": 0,
+      "sell": 4,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_bow0.png",
+      "source": "黑羽渡鸦",
+      "attack": {
+        "cd": 0.44,
+        "reach": 285,
+        "mult": 1,
+        "shot": "arrow",
+        "mp": 0,
+        "size": 1.15,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_bow1": {
+      "name": "吸血鬼猎影弓",
+      "slot": "武器",
+      "stats": {
+        "atk": 7
+      },
+      "price": 0,
+      "sell": 6,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_bow1.png",
+      "source": "暗血术士",
+      "attack": {
+        "cd": 0.46,
+        "reach": 287,
+        "mult": 1,
+        "shot": "arrow",
+        "mp": 0,
+        "size": 1.15,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_bow2": {
+      "name": "夜幕猎弓",
+      "slot": "武器",
+      "stats": {
+        "atk": 9
+      },
+      "price": 0,
+      "sell": 8,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_bow2.png",
+      "source": "诅咒侍从",
+      "attack": {
+        "cd": 0.47,
+        "reach": 289,
+        "mult": 1,
+        "shot": "arrow",
+        "mp": 0,
+        "size": 1.15,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_axe0": {
+      "name": "断罪黑斧",
+      "slot": "武器",
+      "stats": {
+        "atk": 7
+      },
+      "price": 0,
+      "sell": 4,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_axe0.png",
+      "source": "夜翼蝙蝠",
+      "attack": {
+        "cd": 0.84,
+        "reach": 54,
+        "mult": 1.8,
+        "shot": "",
+        "mp": 0,
+        "size": 1.25,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_axe1": {
+      "name": "绯月战戟",
+      "slot": "武器",
+      "stats": {
+        "atk": 9
+      },
+      "price": 0,
+      "sell": 6,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_axe1.png",
+      "source": "血影犬",
+      "attack": {
+        "cd": 0.87,
+        "reach": 56,
+        "mult": 1.8,
+        "shot": "",
+        "mp": 0,
+        "size": 1.25,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_axe2": {
+      "name": "古堡行刑斧",
+      "slot": "武器",
+      "stats": {
+        "atk": 11
+      },
+      "price": 0,
+      "sell": 8,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_axe2.png",
+      "source": "重甲夜卫",
+      "attack": {
+        "cd": 0.9,
+        "reach": 58,
+        "mult": 1.8,
+        "shot": "",
+        "mp": 0,
+        "size": 1.25,
+        "grip": [
+          -10,
+          10
+        ]
+      }
+    },
+    "c2_head0": {
+      "name": "夜鸦礼帽",
+      "slot": "头盔",
+      "stats": {
+        "def": 2,
+        "mp": 4
+      },
+      "price": 0,
+      "sell": 4,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_head0.png",
+      "source": "黑羽渡鸦"
+    },
+    "c2_head1": {
+      "name": "血纹护额",
+      "slot": "头盔",
+      "stats": {
+        "def": 3,
+        "mp": 6
+      },
+      "price": 0,
+      "sell": 6,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_head1.png",
+      "source": "暗血术士"
+    },
+    "c2_head2": {
+      "name": "黑铁蝠翼盔",
+      "slot": "头盔",
+      "stats": {
+        "def": 4,
+        "mp": 8
+      },
+      "price": 0,
+      "sell": 8,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_head2.png",
+      "source": "诅咒侍从"
+    },
+    "c2_head3": {
+      "name": "绯月贵族冠",
+      "slot": "头盔",
+      "stats": {
+        "def": 5,
+        "mp": 10
+      },
+      "price": 0,
+      "sell": 10,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_head3.png",
+      "source": "黑羽渡鸦"
+    },
+    "c2_head4": {
+      "name": "暗蔷之饰",
+      "slot": "头盔",
+      "stats": {
+        "def": 6,
+        "mp": 12
+      },
+      "price": 0,
+      "sell": 12,
+      "rarity": "史诗",
+      "icon": "res://assets/castle/items/c2_head4.png",
+      "source": "暗血术士"
+    },
+    "c2_coat0": {
+      "name": "暗纹礼服",
+      "slot": "衣服",
+      "stats": {
+        "def": 4,
+        "hp": 8
+      },
+      "price": 0,
+      "sell": 4,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_coat0.png",
+      "source": "血影犬"
+    },
+    "c2_coat1": {
+      "name": "古堡夜卫铠",
+      "slot": "衣服",
+      "stats": {
+        "def": 5,
+        "hp": 11
+      },
+      "price": 0,
+      "sell": 6,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_coat1.png",
+      "source": "重甲夜卫"
+    },
+    "c2_coat2": {
+      "name": "血蔷披风衣",
+      "slot": "衣服",
+      "stats": {
+        "def": 6,
+        "hp": 14
+      },
+      "price": 0,
+      "sell": 8,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_coat2.png",
+      "source": "夜翼蝙蝠"
+    },
+    "c2_coat3": {
+      "name": "黑曜护身甲",
+      "slot": "衣服",
+      "stats": {
+        "def": 7,
+        "hp": 17
+      },
+      "price": 0,
+      "sell": 10,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_coat3.png",
+      "source": "血影犬"
+    },
+    "c2_coat4": {
+      "name": "绯夜战衣",
+      "slot": "衣服",
+      "stats": {
+        "def": 8,
+        "hp": 20
+      },
+      "price": 0,
+      "sell": 12,
+      "rarity": "史诗",
+      "icon": "res://assets/castle/items/c2_coat4.png",
+      "source": "重甲夜卫"
+    },
+    "c2_coat5": {
+      "name": "蝠翼巡夜袍",
+      "slot": "衣服",
+      "stats": {
+        "def": 9,
+        "hp": 23
+      },
+      "price": 0,
+      "sell": 14,
+      "rarity": "史诗",
+      "icon": "res://assets/castle/items/c2_coat5.png",
+      "source": "夜翼蝙蝠"
+    },
+    "c2_jewel0": {
+      "name": "血月吊坠",
+      "slot": "饰品",
+      "stats": {
+        "luk": 2,
+        "dex": 1
+      },
+      "price": 0,
+      "sell": 4,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_jewel0.png",
+      "source": "血影犬"
+    },
+    "c2_jewel1": {
+      "name": "蝠翼耳坠",
+      "slot": "饰品",
+      "stats": {
+        "luk": 3,
+        "dex": 2
+      },
+      "price": 0,
+      "sell": 6,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_jewel1.png",
+      "source": "重甲夜卫"
+    },
+    "c2_jewel2": {
+      "name": "古堡玫瑰胸针",
+      "slot": "饰品",
+      "stats": {
+        "luk": 4,
+        "dex": 3
+      },
+      "price": 0,
+      "sell": 8,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_jewel2.png",
+      "source": "夜翼蝙蝠"
+    },
+    "c2_jewel3": {
+      "name": "暗影指环",
+      "slot": "饰品",
+      "stats": {
+        "luk": 5,
+        "dex": 4
+      },
+      "price": 0,
+      "sell": 10,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_jewel3.png",
+      "source": "血影犬"
+    },
+    "c2_jewel4": {
+      "name": "夜鸦徽章",
+      "slot": "饰品",
+      "stats": {
+        "luk": 6,
+        "dex": 5
+      },
+      "price": 0,
+      "sell": 12,
+      "rarity": "史诗",
+      "icon": "res://assets/castle/items/c2_jewel4.png",
+      "source": "重甲夜卫"
+    },
+    "c2_potion0": {
+      "name": "暗红回复药",
+      "slot": "消耗品",
+      "stats": {
+        "heal": 55
+      },
+      "price": 0,
+      "sell": 4,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_potion0.png",
+      "source": "诅咒侍从"
+    },
+    "c2_potion1": {
+      "name": "古堡秘制药剂",
+      "slot": "消耗品",
+      "stats": {
+        "heal": 40,
+        "mana": 20
+      },
+      "price": 0,
+      "sell": 6,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_potion1.png",
+      "source": "黑羽渡鸦"
+    },
+    "c2_potion2": {
+      "name": "夜露魔力药水",
+      "slot": "消耗品",
+      "stats": {
+        "mana": 36
+      },
+      "price": 0,
+      "sell": 8,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_potion2.png",
+      "source": "暗血术士"
+    },
+    "c2_material0": {
+      "name": "蝙蝠尖牙",
+      "slot": "素材",
+      "stats": {},
+      "price": 0,
+      "sell": 4,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_material0.png",
+      "source": "夜翼蝙蝠"
+    },
+    "c2_material1": {
+      "name": "暗血结晶",
+      "slot": "素材",
+      "stats": {},
+      "price": 0,
+      "sell": 6,
+      "rarity": "优秀",
+      "icon": "res://assets/castle/items/c2_material1.png",
+      "source": "暗血术士"
+    },
+    "c2_material2": {
+      "name": "黑羽碎片",
+      "slot": "素材",
+      "stats": {},
+      "price": 0,
+      "sell": 8,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_material2.png",
+      "source": "黑羽渡鸦"
+    },
+    "c2_material3": {
+      "name": "绯月石",
+      "slot": "素材",
+      "stats": {},
+      "price": 0,
+      "sell": 10,
+      "rarity": "稀有",
+      "icon": "res://assets/castle/items/c2_material3.png",
+      "source": "重甲夜卫"
+    },
+    "c2_material4": {
+      "name": "诅咒丝线",
+      "slot": "素材",
+      "stats": {},
+      "price": 0,
+      "sell": 12,
+      "rarity": "史诗",
+      "icon": "res://assets/castle/items/c2_material4.png",
+      "source": "诅咒侍从"
+    },
+    "c2_material5": {
+      "name": "古堡徽印",
+      "slot": "素材",
+      "stats": {},
+      "price": 0,
+      "sell": 14,
+      "rarity": "史诗",
+      "icon": "res://assets/castle/items/c2_material5.png",
+      "source": "血影犬"
+    },
+    "c2_relic0": {
+      "name": "艾薇萝娜的绯月徽记",
+      "slot": "饰品",
+      "stats": {
+        "luk": 2,
+        "dex": 1
+      },
+      "price": 0,
+      "sell": 4,
+      "rarity": "传说",
+      "icon": "res://assets/castle/items/c2_relic0.png",
+      "source": "绯月公女"
+    },
+    "c2_relic1": {
+      "name": "破碎蝠翼冠",
+      "slot": "头盔",
+      "stats": {
+        "def": 3,
+        "mp": 6
+      },
+      "price": 0,
+      "sell": 6,
+      "rarity": "史诗",
+      "icon": "res://assets/castle/items/c2_relic1.png",
+      "source": "绯月公女"
+    },
+    "c2_relic2": {
+      "name": "暗夜王座碎片",
+      "slot": "素材",
+      "stats": {},
+      "price": 0,
+      "sell": 8,
+      "rarity": "史诗",
+      "icon": "res://assets/castle/items/c2_relic2.png",
+      "source": "绯月公女"
+    },
+    "c2_relic3": {
+      "name": "绯月公女之证",
+      "slot": "素材",
+      "stats": {},
+      "price": 0,
+      "sell": 10,
+      "rarity": "传说",
+      "icon": "res://assets/castle/items/c2_relic3.png",
+      "source": "绯月公女"
+    },
+    "moss_sword": {
+      "name": "苔纹短剑",
+      "slot": "武器",
+      "stats": {
+        "atk": 12,
+        "str": 2
+      },
+      "price": 0,
+      "rarity": "稀有",
+      "attack": {
+        "cd": 0.32,
+        "reach": 47,
+        "mult": 1,
+        "shot": "",
+        "mp": 0,
+        "size": 1,
+        "grip": [
+          -9.2,
+          9.4
+        ]
+      },
+      "icon": "res://assets/emerald/moss_sword.png",
+      "sell": 20,
+      "source": "翡翠森境普通怪物"
+    },
+    "feather_bow": {
+      "name": "青羽长弓",
+      "slot": "武器",
+      "stats": {
+        "atk": 11,
+        "dex": 4
+      },
+      "price": 0,
+      "rarity": "稀有",
+      "attack": {
+        "cd": 0.44,
+        "reach": 285,
+        "mult": 1,
+        "shot": "arrow",
+        "mp": 0,
+        "size": 1.15,
+        "grip": [
+          -7.6,
+          -2.4
+        ]
+      },
+      "icon": "res://assets/emerald/feather_bow.png",
+      "sell": 20,
+      "source": "翡翠森境普通怪物"
+    },
+    "vine_axe": {
+      "name": "古藤战斧",
+      "slot": "武器",
+      "stats": {
+        "atk": 16,
+        "str": 3
+      },
+      "price": 0,
+      "rarity": "稀有",
+      "attack": {
+        "cd": 0.84,
+        "reach": 54,
+        "mult": 1.8,
+        "shot": "",
+        "mp": 0,
+        "size": 1.25,
+        "grip": [
+          -6.5,
+          3.3
+        ]
+      },
+      "icon": "res://assets/emerald/vine_axe.png",
+      "sell": 20,
+      "source": "翡翠森境普通怪物"
+    },
+    "leaf_helm": {
+      "name": "叶冠轻盔",
+      "slot": "头盔",
+      "stats": {
+        "def": 6,
+        "hp": 12
+      },
+      "price": 0,
+      "rarity": "稀有",
+      "icon": "res://assets/emerald/leaf_helm.png",
+      "sell": 20,
+      "source": "翡翠森境普通怪物"
+    },
+    "moss_coat": {
+      "name": "苔纹旅装",
+      "slot": "衣服",
+      "stats": {
+        "def": 8,
+        "hp": 18
+      },
+      "price": 0,
+      "rarity": "稀有",
+      "icon": "res://assets/emerald/moss_coat.png",
+      "sell": 20,
+      "source": "翡翠森境普通怪物"
+    },
+    "tail_spear": {
+      "name": "彩尾长枪",
+      "slot": "武器",
+      "stats": {
+        "atk": 23,
+        "str": 5,
+        "dex": 3
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "attack": {
+        "cd": 0.49,
+        "reach": 82,
+        "mult": 1.08,
+        "shot": "",
+        "mp": 0,
+        "size": 1.7,
+        "grip": [
+          -3.1,
+          2.9
+        ]
+      },
+      "icon": "res://assets/emerald/tail_spear.png",
+      "sell": 55,
+      "source": "炫彩猫娘专属"
+    },
+    "star_staff": {
+      "name": "星绒法杖",
+      "slot": "武器",
+      "stats": {
+        "atk": 22,
+        "int": 6,
+        "mp": 12
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "attack": {
+        "cd": 0.55,
+        "reach": 225,
+        "mult": 1.2,
+        "shot": "magic",
+        "mp": 2,
+        "size": 1.25,
+        "grip": [
+          -2.5,
+          1.5
+        ]
+      },
+      "icon": "res://assets/emerald/star_staff.png",
+      "sell": 55,
+      "source": "炫彩猫娘专属"
+    },
+    "cat_crown": {
+      "name": "绮彩猫耳冠",
+      "slot": "头盔",
+      "stats": {
+        "def": 11,
+        "hp": 26,
+        "mp": 8
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "icon": "res://assets/emerald/cat_crown.png",
+      "sell": 55,
+      "source": "炫彩猫娘专属"
+    },
+    "prism_coat": {
+      "name": "虹绒灵衣",
+      "slot": "衣服",
+      "stats": {
+        "def": 14,
+        "hp": 36,
+        "int": 3
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "icon": "res://assets/emerald/prism_coat.png",
+      "sell": 55,
+      "source": "炫彩猫娘专属"
+    },
+    "dew": {
+      "name": "森林露珠",
+      "slot": "素材",
+      "stats": {},
+      "price": 0,
+      "sell": 0,
+      "rarity": "普通",
+      "icon": "res://assets/emerald/dew.png",
+      "source": "森林生灵 · 艾琳的任务物品",
+      "quest_item": true
+    },
+    "mana": {
+      "name": "魔力药水",
+      "slot": "消耗品",
+      "stats": {
+        "mana": 30
+      },
+      "price": 10,
+      "rarity": "普通",
+      "icon": "res://assets/emerald/mana.png",
+      "sell": 4,
+      "source": "森林商人·艾琳"
+    },
+    "ration": {
+      "name": "森林补给品",
+      "slot": "消耗品",
+      "stats": {
+        "heal": 36,
+        "mana": 12
+      },
+      "price": 15,
+      "rarity": "普通",
+      "icon": "res://assets/emerald/ration.png",
+      "sell": 4,
+      "source": "森林商人·艾琳"
+    },
+    "a_sword": {
+      "name": "星纹短剑",
+      "slot": "武器",
+      "stats": {
+        "atk": 15,
+        "str": 2
+      },
+      "price": 0,
+      "rarity": "稀有",
+      "attack": {
+        "cd": 0.32,
+        "reach": 47,
+        "mult": 1,
+        "shot": "",
+        "mp": 0,
+        "size": 1,
+        "grip": [
+          -9.2,
+          9.4
+        ]
+      },
+      "icon": "res://assets/academy/a_sword.png",
+      "sell": 20,
+      "source": "学院防御使魔",
+      "description": "剑脊刻着引星的浅纹。"
+    },
+    "a_bow": {
+      "name": "月辉长弓",
+      "slot": "武器",
+      "stats": {
+        "atk": 14,
+        "dex": 4
+      },
+      "price": 0,
+      "rarity": "稀有",
+      "attack": {
+        "cd": 0.44,
+        "reach": 285,
+        "mult": 1,
+        "shot": "arrow",
+        "mp": 0,
+        "size": 1.15,
+        "grip": [
+          -7.6,
+          -2.4
+        ]
+      },
+      "icon": "res://assets/academy/a_bow.png",
+      "sell": 20,
+      "source": "学院防御使魔",
+      "description": "月牙形的弓臂随弦轻鸣。"
+    },
+    "a_axe": {
+      "name": "秘银战斧",
+      "slot": "武器",
+      "stats": {
+        "atk": 19,
+        "str": 3
+      },
+      "price": 0,
+      "rarity": "稀有",
+      "attack": {
+        "cd": 0.84,
+        "reach": 54,
+        "mult": 1.8,
+        "shot": "",
+        "mp": 0,
+        "size": 1.25,
+        "grip": [
+          -6.5,
+          3.3
+        ]
+      },
+      "icon": "res://assets/academy/a_axe.png",
+      "sell": 20,
+      "source": "学院防御使魔",
+      "description": "秘银斧刃嵌入星晶。"
+    },
+    "a_hat": {
+      "name": "学徒法冠",
+      "slot": "头盔",
+      "stats": {
+        "def": 9,
+        "hp": 12
+      },
+      "price": 0,
+      "rarity": "稀有",
+      "icon": "res://assets/academy/a_hat.png",
+      "sell": 20,
+      "source": "学院防御使魔",
+      "description": "帽檐缀有入学徽记。"
+    },
+    "a_robe": {
+      "name": "星术长袍",
+      "slot": "衣服",
+      "stats": {
+        "def": 11,
+        "hp": 18
+      },
+      "price": 0,
+      "rarity": "稀有",
+      "icon": "res://assets/academy/a_robe.png",
+      "sell": 20,
+      "source": "学院防御使魔",
+      "description": "深蓝外袍织入御术丝线。"
+    },
+    "a_spear": {
+      "name": "星辉圣枪",
+      "slot": "武器",
+      "stats": {
+        "atk": 27,
+        "str": 5,
+        "dex": 3
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "attack": {
+        "cd": 0.49,
+        "reach": 82,
+        "mult": 1.08,
+        "shot": "",
+        "mp": 0,
+        "size": 1.7,
+        "grip": [
+          -3.1,
+          2.9
+        ]
+      },
+      "icon": "res://assets/academy/a_spear.png",
+      "sell": 55,
+      "source": "星辉院长专属",
+      "description": "金色枪尖凝着天光。"
+    },
+    "a_staff": {
+      "name": "星辰权杖",
+      "slot": "武器",
+      "stats": {
+        "atk": 26,
+        "int": 6,
+        "mp": 12
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "attack": {
+        "cd": 0.55,
+        "reach": 225,
+        "mult": 1.2,
+        "shot": "magic",
+        "mp": 2,
+        "size": 1.25,
+        "grip": [
+          -2.5,
+          1.5
+        ]
+      },
+      "icon": "res://assets/academy/a_staff.png",
+      "sell": 55,
+      "source": "星辉院长专属",
+      "description": "权杖顶端封存星核。"
+    },
+    "a_crown": {
+      "name": "星辉贤者冠",
+      "slot": "头盔",
+      "stats": {
+        "def": 15,
+        "hp": 26,
+        "mp": 8
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "icon": "res://assets/academy/a_crown.png",
+      "sell": 55,
+      "source": "星辉院长专属",
+      "description": "金冠铭刻历代观测记录。"
+    },
+    "a_gown": {
+      "name": "星辉贤者袍",
+      "slot": "衣服",
+      "stats": {
+        "def": 18,
+        "hp": 36,
+        "int": 3
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "icon": "res://assets/academy/a_gown.png",
+      "sell": 55,
+      "source": "星辉院长专属",
+      "description": "长袍内衬绣着星图。"
+    },
+    "a_page": {
+      "name": "遗失的星辰书页",
+      "slot": "素材",
+      "stats": {},
+      "price": 0,
+      "sell": 0,
+      "rarity": "普通",
+      "icon": "res://assets/academy/a_page.png",
+      "source": "魔法书灵与学院探索",
+      "quest_item": true,
+      "description": "莉雅典籍中散落的一页。"
+    },
+    "flash_head": {
+      "name": "闪光的头颅",
+      "slot": "素材",
+      "source": "实验区走廊 · 黄色闪光必掉",
+      "icon": "res://assets/lab/head.png",
+      "rarity": "普通",
+      "stats": {},
+      "price": 0,
+      "sell": 0,
+      "quest_item": true
+    },
+    "lab_chip": {
+      "name": "校准芯片",
+      "slot": "素材",
+      "source": "研究所普通怪物",
+      "icon": "res://assets/lab/chip.png",
+      "rarity": "普通",
+      "stats": {},
+      "price": 0,
+      "sell": 8,
+      "quest_item": false
+    },
+    "sun_sword": {
+      "name": "曦光短剑",
+      "slot": "武器",
+      "stats": {
+        "atk": 18,
+        "str": 2
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "attack": {
+        "cd": 0.32,
+        "reach": 47,
+        "mult": 1,
+        "shot": "",
+        "mp": 0,
+        "size": 1,
+        "grip": [
+          -9.2,
+          9.4
+        ]
+      },
+      "icon": "res://assets/sun/sun_sword.png",
+      "sell": 20,
+      "source": "太阳神殿普通怪物",
+      "description": "剑脊收拢了清晨的第一缕光。"
+    },
+    "sun_bow": {
+      "name": "向阳长弓",
+      "slot": "武器",
+      "stats": {
+        "atk": 16,
+        "dex": 4
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "attack": {
+        "cd": 0.44,
+        "reach": 285,
+        "mult": 1,
+        "shot": "arrow",
+        "mp": 0,
+        "size": 1.15,
+        "grip": [
+          -7.6,
+          -2.4
+        ]
+      },
+      "icon": "res://assets/sun/sun_bow.png",
+      "sell": 20,
+      "source": "太阳神殿普通怪物",
+      "description": "花盘朝阳，弓弦如露。"
+    },
+    "sun_axe": {
+      "name": "金穗战斧",
+      "slot": "武器",
+      "stats": {
+        "atk": 22,
+        "str": 3
+      },
+      "price": 0,
+      "rarity": "史诗",
+      "attack": {
+        "cd": 0.84,
+        "reach": 54,
+        "mult": 1.8,
+        "shot": "",
+        "mp": 0,
+        "size": 1.25,
+        "grip": [
+          -6.5,
+          3.3
+        ]
+      },
+      "icon": "res://assets/sun/sun_axe.png",
+      "sell": 20,
+      "source": "太阳神殿普通怪物",
+      "description": "金穗绕在厚重的斧颈。"
+    },
+    "sun_spear": {
+      "name": "日轮圣枪",
+      "slot": "武器",
+      "stats": {
+        "atk": 27,
+        "str": 5,
+        "dex": 3
+      },
+      "price": 0,
+      "rarity": "传说",
+      "attack": {
+        "cd": 0.49,
+        "reach": 82,
+        "mult": 1.08,
+        "shot": "",
+        "mp": 0,
+        "size": 1.7,
+        "grip": [
+          -3.1,
+          2.9
+        ]
+      },
+      "icon": "res://assets/sun/sun_spear.png",
+      "sell": 55,
+      "source": "太阳神女 · 终章必得",
+      "description": "双环枪刃之间藏着一轮小太阳。"
+    },
+    "sun_staff": {
+      "name": "圣女神谕",
+      "slot": "武器",
+      "stats": {
+        "atk": 23,
+        "int": 6,
+        "mp": 12
+      },
+      "price": 0,
+      "rarity": "传说",
+      "attack": {
+        "cd": 0.55,
+        "reach": 225,
+        "mult": 1.2,
+        "shot": "magic",
+        "mp": 2,
+        "size": 1.25,
+        "grip": [
+          -5,
+          4
+        ]
+      },
+      "icon": "res://assets/sun/sun_staff.png",
+      "sell": 55,
+      "source": "太阳神女 · 终章必得",
+      "description": "棕色书封上，向日葵在无风时翻开。"
+    }
+  },
+  "mobs": {
+    "foam": {
+      "name": "铃泡团",
+      "speed": 42,
+      "xp": 10,
+      "gold": 4,
+      "reach": 27,
+      "delay": 0.55,
+      "drops": [
+        [
+          "salve",
+          0.6
+        ],
+        [
+          "salt",
+          0.6
+        ]
+      ]
+    },
+    "kelp": {
+      "name": "藻灯灵",
+      "speed": 48,
+      "xp": 14,
+      "gold": 5,
+      "reach": 32,
+      "delay": 0.7,
+      "drops": [
+        [
+          "glove",
+          0.32
+        ],
+        [
+          "crystal",
+          0.35
+        ]
+      ]
+    },
+    "crab": {
+      "name": "陶壳寄客",
+      "speed": 32,
+      "xp": 18,
+      "gold": 7,
+      "reach": 35,
+      "delay": 0.85,
+      "drops": [
+        [
+          "helm",
+          0.4
+        ]
+      ]
+    },
+    "elite": {
+      "name": "金壳巡哨",
+      "speed": 40,
+      "xp": 32,
+      "gold": 13,
+      "reach": 39,
+      "delay": 0.75,
+      "drops": [
+        [
+          "boot",
+          1
+        ],
+        [
+          "crest",
+          0.65
+        ]
+      ]
+    },
+    "maid": {
+      "name": "潮汐女仆",
+      "speed": 47,
+      "xp": 96,
+      "gold": 45,
+      "reach": 46,
+      "delay": 0.65,
+      "drops": [
+        [
+          "pearl",
+          1
+        ],
+        [
+          "staff",
+          1
+        ],
+        [
+          "axe",
+          1
+        ],
+        [
+          "coral",
+          1
+        ]
+      ]
+    },
+    "bat": {
+      "name": "夜翼蝙蝠",
+      "speed": 66,
+      "xp": 14,
+      "gold": 5,
+      "reach": 29,
+      "delay": 0.4,
+      "drops": [
+        [
+          "c2_sword0",
+          0.15
+        ],
+        [
+          "c2_staff0",
+          0.15
+        ],
+        [
+          "c2_axe0",
+          0.15
+        ],
+        [
+          "c2_coat2",
+          0.15
+        ],
+        [
+          "c2_coat5",
+          0.15
+        ],
+        [
+          "c2_jewel2",
+          0.15
+        ],
+        [
+          "c2_material0",
+          0.66
+        ]
+      ],
+      "castle_ai": true
+    },
+    "retainer": {
+      "name": "诅咒侍从",
+      "speed": 38,
+      "xp": 19,
+      "gold": 7,
+      "reach": 37,
+      "delay": 0.64,
+      "drops": [
+        [
+          "c2_spear2",
+          0.15
+        ],
+        [
+          "c2_bow2",
+          0.15
+        ],
+        [
+          "c2_head2",
+          0.15
+        ],
+        [
+          "c2_potion0",
+          0.3
+        ],
+        [
+          "c2_material4",
+          0.66
+        ]
+      ],
+      "castle_ai": true
+    },
+    "hound": {
+      "name": "血影犬",
+      "speed": 80,
+      "xp": 18,
+      "gold": 9,
+      "reach": 34,
+      "delay": 0.38,
+      "drops": [
+        [
+          "c2_sword1",
+          0.15
+        ],
+        [
+          "c2_staff1",
+          0.15
+        ],
+        [
+          "c2_axe1",
+          0.15
+        ],
+        [
+          "c2_coat0",
+          0.15
+        ],
+        [
+          "c2_coat3",
+          0.15
+        ],
+        [
+          "c2_jewel0",
+          0.15
+        ],
+        [
+          "c2_jewel3",
+          0.15
+        ],
+        [
+          "c2_material5",
+          0.66
+        ]
+      ],
+      "castle_ai": true
+    },
+    "raven": {
+      "name": "黑羽渡鸦",
+      "speed": 61,
+      "xp": 16,
+      "gold": 11,
+      "reach": 34,
+      "delay": 0.5,
+      "drops": [
+        [
+          "c2_spear0",
+          0.15
+        ],
+        [
+          "c2_bow0",
+          0.15
+        ],
+        [
+          "c2_head0",
+          0.15
+        ],
+        [
+          "c2_head3",
+          0.15
+        ],
+        [
+          "c2_potion1",
+          0.3
+        ],
+        [
+          "c2_material2",
+          0.66
+        ]
+      ],
+      "castle_ai": true
+    },
+    "guard": {
+      "name": "重甲夜卫",
+      "speed": 30,
+      "xp": 39,
+      "gold": 13,
+      "reach": 49,
+      "delay": 0.94,
+      "drops": [
+        [
+          "c2_sword2",
+          0.15
+        ],
+        [
+          "c2_staff2",
+          0.15
+        ],
+        [
+          "c2_axe2",
+          0.15
+        ],
+        [
+          "c2_coat1",
+          0.15
+        ],
+        [
+          "c2_coat4",
+          0.15
+        ],
+        [
+          "c2_jewel1",
+          0.15
+        ],
+        [
+          "c2_jewel4",
+          0.15
+        ],
+        [
+          "c2_material3",
+          0.66
+        ]
+      ],
+      "castle_ai": true
+    },
+    "warlock": {
+      "name": "暗血术士",
+      "speed": 34,
+      "xp": 43,
+      "gold": 15,
+      "reach": 144,
+      "delay": 0.82,
+      "drops": [
+        [
+          "c2_spear1",
+          0.15
+        ],
+        [
+          "c2_bow1",
+          0.15
+        ],
+        [
+          "c2_head1",
+          0.15
+        ],
+        [
+          "c2_head4",
+          0.15
+        ],
+        [
+          "c2_potion2",
+          0.3
+        ],
+        [
+          "c2_material1",
+          0.66
+        ]
+      ],
+      "castle_ai": true
+    },
+    "duchess": {
+      "name": "绯月公女",
+      "speed": 56,
+      "xp": 155,
+      "gold": 17,
+      "reach": 68,
+      "delay": 0.72,
+      "drops": [
+        [
+          "c2_relic0",
+          1
+        ],
+        [
+          "c2_relic1",
+          0.5
+        ],
+        [
+          "c2_relic2",
+          0.85
+        ],
+        [
+          "c2_relic3",
+          1
+        ]
+      ]
+    },
+    "moss": {
+      "name": "苔团史莱姆",
+      "speed": 48,
+      "xp": 17,
+      "gold": 10,
+      "reach": 38,
+      "delay": 0.5,
+      "drops": [
+        [
+          "moss_sword",
+          0.11
+        ],
+        [
+          "feather_bow",
+          0.05
+        ],
+        [
+          "vine_axe",
+          0.04
+        ],
+        [
+          "leaf_helm",
+          0.07
+        ],
+        [
+          "moss_coat",
+          0.05
+        ],
+        [
+          "dew",
+          0.57
+        ]
+      ]
+    },
+    "moth": {
+      "name": "荧光飞蛾",
+      "speed": 69,
+      "xp": 20,
+      "gold": 12,
+      "reach": 128,
+      "delay": 0.78,
+      "drops": [
+        [
+          "moss_sword",
+          0.04
+        ],
+        [
+          "feather_bow",
+          0.12
+        ],
+        [
+          "vine_axe",
+          0.04
+        ],
+        [
+          "leaf_helm",
+          0.06
+        ],
+        [
+          "moss_coat",
+          0.06
+        ],
+        [
+          "dew",
+          0.57
+        ]
+      ]
+    },
+    "vine": {
+      "name": "藤蔓守卫",
+      "speed": 34,
+      "xp": 28,
+      "gold": 15,
+      "reach": 69,
+      "delay": 0.87,
+      "drops": [
+        [
+          "moss_sword",
+          0.04
+        ],
+        [
+          "feather_bow",
+          0.04
+        ],
+        [
+          "vine_axe",
+          0.13
+        ],
+        [
+          "leaf_helm",
+          0.06
+        ],
+        [
+          "moss_coat",
+          0.09
+        ],
+        [
+          "dew",
+          0.8
+        ]
+      ]
+    },
+    "cat": {
+      "name": "炫彩猫娘",
+      "speed": 73,
+      "xp": 70,
+      "gold": 28,
+      "reach": 83,
+      "delay": 0.7,
+      "drops": []
+    },
+    "book": {
+      "name": "魔法书灵",
+      "speed": 38,
+      "reach": 137,
+      "delay": 0.85,
+      "xp": 28,
+      "gold": 11,
+      "drops": [
+        [
+          "a_sword",
+          0.13
+        ],
+        [
+          "a_bow",
+          0.065
+        ],
+        [
+          "a_axe",
+          0.065
+        ],
+        [
+          "a_hat",
+          0.065
+        ],
+        [
+          "a_robe",
+          0.065
+        ],
+        [
+          "a_page",
+          0.85
+        ]
+      ]
+    },
+    "spark": {
+      "name": "星尘精灵",
+      "speed": 78,
+      "reach": 115,
+      "delay": 0.56,
+      "xp": 29,
+      "gold": 12,
+      "drops": [
+        [
+          "a_sword",
+          0.065
+        ],
+        [
+          "a_bow",
+          0.13
+        ],
+        [
+          "a_axe",
+          0.065
+        ],
+        [
+          "a_hat",
+          0.065
+        ],
+        [
+          "a_robe",
+          0.065
+        ]
+      ]
+    },
+    "golem": {
+      "name": "炼金魔偶",
+      "speed": 32,
+      "reach": 49,
+      "delay": 0.82,
+      "xp": 35,
+      "gold": 19,
+      "drops": [
+        [
+          "a_sword",
+          0.065
+        ],
+        [
+          "a_bow",
+          0.065
+        ],
+        [
+          "a_axe",
+          0.13
+        ],
+        [
+          "a_hat",
+          0.065
+        ],
+        [
+          "a_robe",
+          0.065
+        ]
+      ]
+    },
+    "dean": {
+      "name": "星辉院长",
+      "speed": 63,
+      "reach": 80,
+      "delay": 0.75,
+      "xp": 93,
+      "gold": 33,
+      "drops": []
+    },
+    "probe": {
+      "name": "巡检机球",
+      "speed": 68,
+      "reach": 32,
+      "delay": 0.46,
+      "xp": 24,
+      "gold": 9,
+      "drops": [
+        [
+          "lab_chip",
+          0.56
+        ]
+      ]
+    },
+    "gel": {
+      "name": "数据黏团",
+      "speed": 39,
+      "reach": 36,
+      "delay": 0.52,
+      "xp": 27,
+      "gold": 11,
+      "drops": [
+        [
+          "lab_chip",
+          0.64
+        ]
+      ]
+    },
+    "warden": {
+      "name": "实验守卫",
+      "speed": 34,
+      "reach": 49,
+      "delay": 0.77,
+      "xp": 35,
+      "gold": 16,
+      "drops": [
+        [
+          "lab_chip",
+          0.82
+        ]
+      ]
+    },
+    "flash": {
+      "name": "黄色闪光",
+      "speed": 67,
+      "reach": 156,
+      "delay": 0.83,
+      "xp": 44,
+      "gold": 19,
+      "drops": [],
+      "scene": "res://scenes/monsters/yellow_flash.tscn",
+      "guaranteed_item": "flash_head"
+    },
+    "bean": {
+      "name": "豆神",
+      "speed": 72,
+      "reach": 126,
+      "delay": 0.78,
+      "xp": 115,
+      "gold": 56,
+      "drops": []
+    },
+    "bloom": {
+      "name": "向阳花妖",
+      "speed": 46,
+      "reach": 38,
+      "delay": 0.44,
+      "xp": 34,
+      "gold": 12,
+      "drops": [
+        [
+          "sun_sword",
+          0.32
+        ],
+        [
+          "sun_bow",
+          0.14
+        ],
+        [
+          "sun_axe",
+          0.14
+        ]
+      ],
+      "scene": "res://scenes/monsters/solar_foe.tscn"
+    },
+    "wisp": {
+      "name": "日光精灵",
+      "speed": 64,
+      "reach": 185,
+      "delay": 0.53,
+      "xp": 39,
+      "gold": 16,
+      "drops": [
+        [
+          "sun_sword",
+          0.14
+        ],
+        [
+          "sun_bow",
+          0.32
+        ],
+        [
+          "sun_axe",
+          0.14
+        ]
+      ],
+      "scene": "res://scenes/monsters/solar_foe.tscn"
+    },
+    "idol": {
+      "name": "圣殿石卫",
+      "speed": 29,
+      "reach": 49,
+      "delay": 0.68,
+      "xp": 44,
+      "gold": 20,
+      "drops": [
+        [
+          "sun_sword",
+          0.14
+        ],
+        [
+          "sun_bow",
+          0.14
+        ],
+        [
+          "sun_axe",
+          0.32
+        ]
+      ],
+      "scene": "res://scenes/monsters/solar_foe.tscn"
+    },
+    "aegis": {
+      "name": "神女护卫",
+      "speed": 38,
+      "reach": 48,
+      "delay": 0.64,
+      "xp": 49,
+      "gold": 24,
+      "drops": [
+        [
+          "crystal",
+          1
+        ]
+      ],
+      "scene": "res://scenes/monsters/solar_foe.tscn"
+    },
+    "lancer": {
+      "name": "神女护卫",
+      "speed": 77,
+      "reach": 92,
+      "delay": 0.52,
+      "xp": 54,
+      "gold": 28,
+      "drops": [
+        [
+          "crystal",
+          1
+        ]
+      ],
+      "scene": "res://scenes/monsters/solar_foe.tscn"
+    },
+    "cantor": {
+      "name": "神女护卫",
+      "speed": 36,
+      "reach": 205,
+      "delay": 0.71,
+      "xp": 59,
+      "gold": 32,
+      "drops": [
+        [
+          "crystal",
+          1
+        ]
+      ],
+      "scene": "res://scenes/monsters/solar_foe.tscn"
+    },
+    "sol": {
+      "name": "太阳神女",
+      "speed": 52,
+      "reach": 125,
+      "delay": 0.7,
+      "xp": 64,
+      "gold": 36,
+      "drops": []
+    }
+  },
+  "rarities": [
+    "普通",
+    "优秀",
+    "稀有",
+    "史诗",
+    "传说"
+  ],
+  "classes": {
+    "warrior": {
+      "str": 6,
+      "dex": 4,
+      "int": 2,
+      "luk": 3
+    }
+  },
+  "skills": {
+    "breaker": {
+      "name": "龙牙斩",
+      "mp": 5,
+      "cd": 2.2,
+      "mult": 0.95,
+      "reach": 65
+    },
+    "pulse": {
+      "name": "龙翼震",
+      "mp": 9,
+      "cd": 4.5,
+      "mult": 1.3,
+      "reach": 82
+    }
+  },
+  "bosses": {
+    "maid": {
+      "scene": "res://scenes/bosses/tide_maid.tscn",
+      "phase_at": 0.5,
+      "fast_cast": 0.8,
+      "fast_recovery": 0.73,
+      "moves": "tide"
+    },
+    "duchess": {
+      "scene": "res://scenes/bosses/boss_02.tscn",
+      "phase_at": 0,
+      "fast_cast": 1,
+      "fast_recovery": 1,
+      "moves": "blood",
+      "thresholds": [
+        0.6,
+        0.25
+      ]
+    },
+    "cat": {
+      "scene": "res://scenes/bosses/boss_03.tscn",
+      "phase_at": 0.5,
+      "fast_cast": 0.85,
+      "fast_recovery": 0.8,
+      "moves": "forest"
+    },
+    "dean": {
+      "scene": "res://scenes/bosses/boss_04.tscn",
+      "moves": "astral",
+      "phase_at": 0,
+      "fast_cast": 0.81,
+      "fast_recovery": 0.78
+    },
+    "bean": {
+      "scene": "res://scenes/bosses/boss_05.tscn",
+      "moves": "lab",
+      "phase_at": 0,
+      "fast_cast": 0.77,
+      "fast_recovery": 0.73
+    },
+    "sol": {
+      "scene": "res://scenes/bosses/boss_06.tscn",
+      "moves": "sun",
+      "phase_at": 0,
+      "fast_cast": 1,
+      "fast_recovery": 1
+    }
+  },
+  "move_sets": {
+    "tide": [
+      {
+        "id": "sweep",
+        "name": "尾巴横扫",
+        "wind": 0.8,
+        "cd": 1.2,
+        "range": 62
+      },
+      {
+        "id": "orb",
+        "name": "水球发射",
+        "wind": 0.7,
+        "cd": 1.4,
+        "range": 210
+      },
+      {
+        "id": "ring",
+        "name": "地面水环",
+        "wind": 1.1,
+        "cd": 1.2,
+        "range": 38
+      },
+      {
+        "id": "rush",
+        "name": "潮汐冲刺",
+        "wind": 0.8,
+        "cd": 1.5,
+        "range": 145
+      }
+    ],
+    "blood": [
+      {
+        "id": "sweep",
+        "name": "绯月斩",
+        "wind": 0.7,
+        "cd": 1.05,
+        "range": 68
+      },
+      {
+        "id": "orb",
+        "name": "暗血波",
+        "wind": 0.82,
+        "cd": 1.3,
+        "range": 225
+      },
+      {
+        "id": "rush",
+        "name": "血月冲锋",
+        "wind": 0.78,
+        "cd": 1.45,
+        "range": 145
+      },
+      {
+        "id": "bats",
+        "name": "夜蝠环绕",
+        "wind": 1,
+        "cd": 1.45,
+        "range": 73
+      },
+      {
+        "id": "fall",
+        "name": "绯月降临",
+        "wind": 1.08,
+        "cd": 1.6,
+        "range": 49
+      },
+      {
+        "id": "ritual",
+        "name": "鲜血仪式",
+        "wind": 1.35,
+        "cd": 1.9,
+        "range": 66
+      }
+    ],
+    "forest": [
+      {
+        "id": "tail",
+        "name": "猫尾攻击",
+        "wind": 0.8,
+        "cd": 1.5
+      },
+      {
+        "id": "shield",
+        "name": "绒毛护盾",
+        "wind": 0.75,
+        "cd": 6,
+        "duration": 2.4,
+        "weak": 1.5
+      },
+      {
+        "id": "roar",
+        "name": "猫吼功",
+        "wind": 1.05,
+        "cd": 2.1
+      }
+    ],
+    "astral": [
+      {
+        "id": "fan",
+        "name": "星弧扇舞",
+        "wind": 0.85,
+        "cd": 1.6
+      },
+      {
+        "id": "sigil",
+        "name": "星阵禁锢",
+        "wind": 1.15,
+        "cd": 2
+      },
+      {
+        "id": "lamp",
+        "name": "星灯召灵",
+        "wind": 1,
+        "cd": 2.5
+      }
+    ],
+    "lab": [
+      {
+        "id": "cube",
+        "name": "数据方块投射",
+        "wind": 0.78,
+        "cd": 1.35
+      },
+      {
+        "id": "pulse",
+        "name": "终端脉冲",
+        "wind": 0.91,
+        "cd": 1.55
+      },
+      {
+        "id": "pad",
+        "name": "记录板召唤",
+        "wind": 1.05,
+        "cd": 2.05
+      }
+    ],
+    "sun": [
+      {
+        "id": "arc",
+        "name": "日轮斩",
+        "wind": 0.54,
+        "cd": 1
+      },
+      {
+        "id": "flower",
+        "name": "向阳花阵",
+        "wind": 0.72,
+        "cd": 1.35
+      },
+      {
+        "id": "arrow",
+        "name": "烈阳光矢",
+        "wind": 0.76,
+        "cd": 1.36
+      },
+      {
+        "id": "crow",
+        "name": "金乌巡天",
+        "wind": 0.78,
+        "cd": 1.44
+      },
+      {
+        "id": "triple",
+        "name": "日冕连击",
+        "wind": 0.64,
+        "cd": 1.35
+      },
+      {
+        "id": "stars",
+        "name": "炽阳落星",
+        "wind": 0.74,
+        "cd": 1.59
+      },
+      {
+        "id": "cannon",
+        "name": "天穹日光炮",
+        "wind": 0.86,
+        "cd": 1.46
+      },
+      {
+        "id": "feather",
+        "name": "金羽风暴",
+        "wind": 0.67,
+        "cd": 1.32
+      },
+      {
+        "id": "wheel",
+        "name": "日轮天罚",
+        "wind": 0.94,
+        "cd": 1.68
+      }
+    ]
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "name": "潮汐海岸",
+      "boss": "潮汐女仆",
+      "theme": "蓝绿海林",
+      "mechanic": "延迟水环",
+      "scene": "res://scenes/maps/tide_forest.tscn",
+      "music": "res://assets/audio/coast_1.wav"
+    },
+    {
+      "id": 2,
+      "name": "绯月古堡",
+      "boss": "绯月公女",
+      "theme": "血月与黑金长廊",
+      "mechanic": "三段血月仪式",
+      "scene": "res://scenes/maps/castle_court.tscn",
+      "music": "res://assets/audio/castle_waltz.wav",
+      "boss_music": "res://assets/audio/crimson_duel.wav",
+      "cover": "res://assets/castle/painted/room0.jpg"
+    },
+    {
+      "id": 3,
+      "name": "翡翠森境",
+      "boss": "炫彩猫娘",
+      "theme": "花藤与萤火",
+      "mechanic": "绒盾与破绽",
+      "scene": "res://scenes/maps/emerald_entrance.tscn",
+      "cover": "res://assets/emerald/entrance.jpg",
+      "music": "res://assets/audio/emerald_lanterns.wav",
+      "boss_music": "res://assets/audio/emerald_prism.wav"
+    },
+    {
+      "id": 4,
+      "name": "星辉魔法学院",
+      "boss": "星辉院长",
+      "theme": "星辰与奥术",
+      "mechanic": "观测台试炼与秘库符文",
+      "scene": "res://scenes/maps/academy_gate.tscn",
+      "music": "res://assets/audio/academy_bells.wav",
+      "boss_music": "res://assets/audio/academy_duel.wav",
+      "cover": "res://assets/academy/gate.jpg"
+    },
+    {
+      "id": 5,
+      "name": "星种研究所",
+      "boss": "豆神",
+      "theme": "未来实验设施",
+      "mechanic": "委托门禁与双生命核心",
+      "scene": "res://scenes/maps/lab_lobby.tscn",
+      "cover": "res://assets/lab/lobby.jpg",
+      "music": "res://assets/audio/lab_explore.wav",
+      "boss_music": "res://assets/audio/lab_duel.wav"
+    },
+    {
+      "id": 6,
+      "name": "太阳神殿",
+      "boss": "太阳神女",
+      "theme": "向日葵与黄金祭坛",
+      "mechanic": "三位护卫与三重日轮",
+      "scene": "res://scenes/maps/sun_field.tscn",
+      "cover": "res://assets/sun/field.jpg",
+      "music": "res://assets/audio/sun_meadow.wav",
+      "boss_music": "res://assets/audio/sun_duel.wav"
+    }
+  ],
+  "quest": {
+    "name": "重燃潮灯",
+    "target": 3,
+    "gold": 20
+  },
+  "maps": {
+    "tide_forest": {
+      "width": 1840,
+      "spawn": [
+        88,
+        248
+      ],
+      "npc": 160,
+      "gate": 1760,
+      "platforms": [
+        [
+          245,
+          224,
+          104
+        ],
+        [
+          372,
+          180,
+          102
+        ],
+        [
+          530,
+          223,
+          120
+        ],
+        [
+          740,
+          217,
+          86
+        ],
+        [
+          850,
+          176,
+          125
+        ],
+        [
+          1115,
+          222,
+          110
+        ],
+        [
+          1350,
+          218,
+          98
+        ],
+        [
+          1490,
+          181,
+          112
+        ]
+      ],
+      "spawns": [
+        [
+          "foam",
+          440
+        ],
+        [
+          "kelp",
+          707
+        ],
+        [
+          "crab",
+          1010
+        ],
+        [
+          "foam",
+          1200
+        ],
+        [
+          "elite",
+          1450
+        ]
+      ]
+    },
+    "tide_chamber": {
+      "width": 740,
+      "spawn": [
+        72,
+        248
+      ],
+      "npc": -500,
+      "gate": 672,
+      "platforms": [
+        [
+          168,
+          219,
+          80
+        ],
+        [
+          466,
+          219,
+          80
+        ]
+      ],
+      "spawns": [
+        [
+          "maid",
+          521
+        ]
+      ]
+    },
+    "castle_court": {
+      "chapter": 2,
+      "name": "古堡前庭",
+      "area": 0,
+      "width": 1120,
+      "spawn": [
+        66,
+        245
+      ],
+      "gate": 1058,
+      "npc": -500,
+      "prev": "",
+      "next": "castle_gallery",
+      "platforms": [
+        [
+          188,
+          222,
+          110
+        ],
+        [
+          337,
+          181,
+          127
+        ],
+        [
+          535,
+          219,
+          120
+        ],
+        [
+          699,
+          177,
+          95
+        ],
+        [
+          844,
+          214,
+          145
+        ]
+      ],
+      "spawns": [
+        [
+          "bat",
+          350
+        ],
+        [
+          "retainer",
+          520
+        ],
+        [
+          "hound",
+          810
+        ]
+      ]
+    },
+    "castle_gallery": {
+      "chapter": 2,
+      "name": "蝠影长廊",
+      "area": 1,
+      "width": 1290,
+      "spawn": [
+        66,
+        245
+      ],
+      "gate": 1228,
+      "npc": -500,
+      "prev": "castle_court",
+      "next": "castle_feast",
+      "platforms": [
+        [
+          155,
+          222,
+          84
+        ],
+        [
+          276,
+          183,
+          100
+        ],
+        [
+          410,
+          146,
+          126
+        ],
+        [
+          582,
+          190,
+          96
+        ],
+        [
+          735,
+          219,
+          87
+        ],
+        [
+          871,
+          181,
+          129
+        ],
+        [
+          1065,
+          217,
+          104
+        ]
+      ],
+      "spawns": [
+        [
+          "raven",
+          330
+        ],
+        [
+          "bat",
+          610
+        ],
+        [
+          "guard",
+          885
+        ],
+        [
+          "hound",
+          1060
+        ]
+      ]
+    },
+    "castle_feast": {
+      "chapter": 2,
+      "name": "血月宴会厅",
+      "area": 2,
+      "width": 1140,
+      "spawn": [
+        66,
+        245
+      ],
+      "gate": 1078,
+      "npc": -500,
+      "prev": "castle_gallery",
+      "next": "castle_throne",
+      "platforms": [
+        [
+          185,
+          225,
+          160
+        ],
+        [
+          392,
+          185,
+          93
+        ],
+        [
+          523,
+          148,
+          102
+        ],
+        [
+          672,
+          187,
+          170
+        ],
+        [
+          907,
+          221,
+          114
+        ]
+      ],
+      "spawns": [
+        [
+          "retainer",
+          310
+        ],
+        [
+          "raven",
+          495
+        ],
+        [
+          "warlock",
+          730
+        ],
+        [
+          "guard",
+          972
+        ]
+      ]
+    },
+    "castle_throne": {
+      "chapter": 2,
+      "name": "绯月王座厅",
+      "area": 3,
+      "width": 780,
+      "spawn": [
+        66,
+        245
+      ],
+      "gate": 718,
+      "npc": -500,
+      "prev": "castle_feast",
+      "next": "",
+      "platforms": [
+        [
+          156,
+          218,
+          97
+        ],
+        [
+          515,
+          218,
+          95
+        ]
+      ],
+      "spawns": [
+        [
+          "duchess",
+          484
+        ]
+      ]
+    },
+    "emerald_entrance": {
+      "chapter": 3,
+      "area": 0,
+      "name": "森林入口",
+      "width": 1120,
+      "gate": 1060,
+      "spawn": [
+        85,
+        250
+      ],
+      "npc": 195,
+      "prev": "castle_court",
+      "next": "emerald_path",
+      "platforms": [
+        [
+          350,
+          215,
+          120
+        ],
+        [
+          530,
+          176,
+          118
+        ],
+        [
+          740,
+          218,
+          125
+        ]
+      ],
+      "spawns": [
+        [
+          "moss",
+          454
+        ],
+        [
+          "moth",
+          728
+        ]
+      ]
+    },
+    "emerald_path": {
+      "chapter": 3,
+      "area": 1,
+      "name": "萤光小径",
+      "width": 1400,
+      "gate": 1340,
+      "spawn": [
+        85,
+        250
+      ],
+      "npc": -500,
+      "prev": "emerald_entrance",
+      "next": "emerald_altar",
+      "platforms": [
+        [
+          155,
+          213,
+          126
+        ],
+        [
+          337,
+          171,
+          113
+        ],
+        [
+          507,
+          138,
+          123
+        ],
+        [
+          686,
+          194,
+          124
+        ],
+        [
+          890,
+          152,
+          140
+        ],
+        [
+          1110,
+          212,
+          128
+        ]
+      ],
+      "spawns": [
+        [
+          "moth",
+          305
+        ],
+        [
+          "moss",
+          550
+        ],
+        [
+          "vine",
+          835
+        ],
+        [
+          "moth",
+          1075
+        ],
+        [
+          "vine",
+          1235
+        ]
+      ]
+    },
+    "emerald_altar": {
+      "chapter": 3,
+      "area": 2,
+      "name": "古树祭坛",
+      "width": 920,
+      "gate": 860,
+      "spawn": [
+        85,
+        250
+      ],
+      "npc": -500,
+      "prev": "emerald_path",
+      "next": "",
+      "platforms": [
+        [
+          200,
+          217,
+          105
+        ],
+        [
+          638,
+          215,
+          110
+        ]
+      ],
+      "spawns": [
+        [
+          "cat",
+          505
+        ]
+      ]
+    },
+    "academy_gate": {
+      "chapter": 4,
+      "area": 0,
+      "name": "星辉学院大门",
+      "width": 1120,
+      "spawn": [
+        85,
+        245
+      ],
+      "gate": 1060,
+      "prev": "emerald_altar",
+      "next": "academy_dome",
+      "npc": 190,
+      "platforms": [
+        [
+          390,
+          216,
+          145
+        ],
+        [
+          580,
+          174,
+          125
+        ]
+      ],
+      "spawns": [
+        [
+          "book",
+          580
+        ],
+        [
+          "spark",
+          830
+        ]
+      ]
+    },
+    "academy_dome": {
+      "chapter": 4,
+      "area": 1,
+      "name": "星辰观测台",
+      "width": 940,
+      "spawn": [
+        85,
+        245
+      ],
+      "gate": 880,
+      "prev": "academy_gate",
+      "next": "academy_vault",
+      "npc": 190,
+      "platforms": [
+        [
+          216,
+          214,
+          122
+        ],
+        [
+          658,
+          216,
+          136
+        ]
+      ],
+      "spawns": [
+        [
+          "dean",
+          470
+        ]
+      ]
+    },
+    "academy_vault": {
+      "chapter": 4,
+      "area": 2,
+      "name": "星辰秘库",
+      "width": 1260,
+      "spawn": [
+        85,
+        245
+      ],
+      "gate": 1200,
+      "prev": "academy_dome",
+      "next": "",
+      "npc": 190,
+      "platforms": [
+        [
+          165,
+          214,
+          130
+        ],
+        [
+          333,
+          172,
+          130
+        ],
+        [
+          554,
+          216,
+          133
+        ],
+        [
+          732,
+          169,
+          128
+        ],
+        [
+          864,
+          213,
+          133
+        ]
+      ],
+      "spawns": [
+        [
+          "book",
+          335
+        ],
+        [
+          "golem",
+          710
+        ],
+        [
+          "spark",
+          1040
+        ]
+      ]
+    },
+    "lab_lobby": {
+      "chapter": 5,
+      "area": 0,
+      "name": "研究所前厅",
+      "width": 1100,
+      "gate": 1030,
+      "prev": "academy_vault",
+      "next": "lab_hall",
+      "spawn": [
+        82,
+        245
+      ],
+      "npc": 188,
+      "platforms": [
+        [
+          375,
+          215,
+          138
+        ],
+        [
+          560,
+          175,
+          125
+        ],
+        [
+          773,
+          214,
+          124
+        ]
+      ],
+      "spawns": [
+        [
+          "probe",
+          515
+        ],
+        [
+          "gel",
+          785
+        ]
+      ]
+    },
+    "lab_hall": {
+      "chapter": 5,
+      "area": 1,
+      "name": "实验区走廊",
+      "width": 1360,
+      "gate": 1290,
+      "prev": "lab_lobby",
+      "next": "lab_cloud",
+      "spawn": [
+        82,
+        245
+      ],
+      "npc": -500,
+      "platforms": [
+        [
+          260,
+          220,
+          120
+        ],
+        [
+          457,
+          177,
+          120
+        ],
+        [
+          682,
+          211,
+          122
+        ],
+        [
+          1094,
+          211,
+          112
+        ]
+      ],
+      "spawns": [
+        [
+          "probe",
+          335
+        ],
+        [
+          "gel",
+          540
+        ],
+        [
+          "warden",
+          740
+        ],
+        [
+          "flash",
+          1010
+        ]
+      ]
+    },
+    "lab_cloud": {
+      "chapter": 5,
+      "area": 2,
+      "name": "云端主控室",
+      "width": 960,
+      "gate": 900,
+      "prev": "lab_hall",
+      "next": "",
+      "spawn": [
+        82,
+        245
+      ],
+      "npc": -500,
+      "platforms": [
+        [
+          200,
+          220,
+          114
+        ],
+        [
+          625,
+          218,
+          117
+        ]
+      ],
+      "spawns": [
+        [
+          "bean",
+          480
+        ]
+      ]
+    },
+    "sun_field": {
+      "chapter": 6,
+      "area": 0,
+      "name": "向阳花海",
+      "width": 1000,
+      "spawn": [
+        82,
+        249
+      ],
+      "gate": 950,
+      "prev": "lab_cloud",
+      "next": "sun_gallery",
+      "npc": 180,
+      "platforms": [
+        [
+          259,
+          219,
+          98
+        ],
+        [
+          504,
+          188,
+          115
+        ],
+        [
+          701,
+          223,
+          90
+        ]
+      ],
+      "spawns": [
+        [
+          "bloom",
+          408
+        ],
+        [
+          "wisp",
+          622
+        ],
+        [
+          "bloom",
+          815
+        ]
+      ]
+    },
+    "sun_gallery": {
+      "chapter": 6,
+      "area": 1,
+      "name": "黄金圣殿回廊",
+      "width": 1060,
+      "spawn": [
+        82,
+        249
+      ],
+      "gate": 1010,
+      "prev": "sun_field",
+      "next": "sun_altar",
+      "npc": -500,
+      "platforms": [
+        [
+          225,
+          214,
+          114
+        ],
+        [
+          438,
+          175,
+          82
+        ],
+        [
+          749,
+          210,
+          96
+        ]
+      ],
+      "spawns": [
+        [
+          "wisp",
+          388
+        ],
+        [
+          "idol",
+          525
+        ],
+        [
+          "bloom",
+          695
+        ],
+        [
+          "idol",
+          875
+        ]
+      ]
+    },
+    "sun_altar": {
+      "chapter": 6,
+      "area": 2,
+      "name": "日轮审判祭坛",
+      "width": 740,
+      "spawn": [
+        82,
+        249
+      ],
+      "gate": 690,
+      "prev": "sun_gallery",
+      "next": "sun_core",
+      "npc": -500,
+      "platforms": [
+        [
+          204,
+          215,
+          92
+        ],
+        [
+          588,
+          214,
+          94
+        ]
+      ],
+      "spawns": [
+        [
+          "aegis",
+          398
+        ],
+        [
+          "lancer",
+          468
+        ],
+        [
+          "cantor",
+          534
+        ]
+      ]
+    },
+    "sun_core": {
+      "chapter": 6,
+      "area": 3,
+      "name": "太阳神殿核心",
+      "width": 672,
+      "spawn": [
+        82,
+        249
+      ],
+      "gate": 622,
+      "prev": "sun_altar",
+      "next": "",
+      "npc": -500,
+      "platforms": [
+        [
+          127,
+          214,
+          78
+        ],
+        [
+          484,
+          215,
+          78
+        ]
+      ],
+      "spawns": [
+        [
+          "sol",
+          385
+        ]
+      ]
+    }
+  },
+  "forest": {
+    "common": [
+      "moss_sword",
+      "feather_bow",
+      "vine_axe",
+      "leaf_helm",
+      "moss_coat"
+    ],
+    "rare": [
+      "tail_spear",
+      "star_staff",
+      "cat_crown",
+      "prism_coat"
+    ],
+    "stock": [
+      "salve",
+      "mana",
+      "ration"
+    ],
+    "quest": {
+      "required": 5,
+      "gold": 65,
+      "potions": 2
+    },
+    "completion_gold": 75
+  },
+  "academy": {
+    "common": [
+      "a_sword",
+      "a_bow",
+      "a_axe",
+      "a_hat",
+      "a_robe"
+    ],
+    "rare": [
+      "a_spear",
+      "a_staff",
+      "a_crown",
+      "a_gown"
+    ],
+    "npc": "学院图书管理员·莉雅",
+    "quest": {
+      "required": 5,
+      "gold": 85,
+      "potions": 2
+    },
+    "runes": [
+      "星纹",
+      "月纹",
+      "日纹"
+    ],
+    "rune_positions": [
+      [
+        620,
+        213
+      ],
+      [
+        395,
+        169
+      ],
+      [
+        930,
+        210
+      ]
+    ],
+    "tablet": 200,
+    "pages": {
+      "academy_gate": [
+        460,
+        213
+      ],
+      "academy_vault": [
+        795,
+        166
+      ]
+    },
+    "completion_gold": 95
+  },
+  "lab": {
+    "npc": "罗伯特",
+    "quest": "收集闪光的头颅",
+    "required": 3,
+    "stock": [
+      "salve",
+      "mana",
+      "ration"
+    ],
+    "elite_respawn": 8
+  },
+  "sun": {
+    "maps": [
+      "sun_field",
+      "sun_gallery",
+      "sun_altar",
+      "sun_core"
+    ],
+    "stock": [
+      "salve",
+      "mana",
+      "ration"
+    ],
+    "normal": [
+      "sun_sword",
+      "sun_bow",
+      "sun_axe"
+    ],
+    "rare": [
+      "sun_spear",
+      "sun_staff"
+    ],
+    "forms": [
+      "日耀形态",
+      "日冕形态",
+      "神临形态"
+    ],
+    "ending_music": "res://assets/audio/sun_home.wav"
+  }
+}

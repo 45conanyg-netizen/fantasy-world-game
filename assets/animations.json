@@ -1,0 +1,2286 @@
+{
+  "warrior": {
+    "idle": {
+      "path": "res://assets/illustrated/warrior.png",
+      "size": [
+        258,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        0
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "run": {
+      "path": "res://assets/illustrated/warrior.png",
+      "size": [
+        258,
+        174
+      ],
+      "frames": 4,
+      "sequence": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "fps": 9,
+      "display_scale": 0.3333333333333333
+    },
+    "jump": {
+      "path": "res://assets/illustrated/warrior.png",
+      "size": [
+        258,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        3
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "fall": {
+      "path": "res://assets/illustrated/warrior.png",
+      "size": [
+        258,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        3
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "attack": {
+      "path": "res://assets/illustrated/warrior.png",
+      "size": [
+        258,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        4
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "cast": {
+      "path": "res://assets/illustrated/warrior.png",
+      "size": [
+        258,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        5
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "hurt": {
+      "path": "res://assets/illustrated/warrior.png",
+      "size": [
+        258,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        3
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "death": {
+      "path": "res://assets/illustrated/warrior.png",
+      "size": [
+        258,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        3
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    }
+  },
+  "maid": {
+    "idle": {
+      "path": "res://assets/illustrated/maid.png",
+      "size": [
+        444,
+        330
+      ],
+      "frames": 1,
+      "sequence": [
+        0
+      ],
+      "fps": 9,
+      "display_scale": 0.3333333333333333
+    },
+    "move": {
+      "path": "res://assets/illustrated/maid.png",
+      "size": [
+        444,
+        330
+      ],
+      "frames": 4,
+      "sequence": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "fps": 9,
+      "display_scale": 0.3333333333333333
+    },
+    "sweep": {
+      "path": "res://assets/illustrated/maid.png",
+      "size": [
+        444,
+        330
+      ],
+      "frames": 1,
+      "sequence": [
+        3
+      ],
+      "fps": 9,
+      "display_scale": 0.3333333333333333
+    },
+    "orb": {
+      "path": "res://assets/illustrated/maid.png",
+      "size": [
+        444,
+        330
+      ],
+      "frames": 1,
+      "sequence": [
+        4
+      ],
+      "fps": 9,
+      "display_scale": 0.3333333333333333
+    },
+    "ring": {
+      "path": "res://assets/illustrated/maid.png",
+      "size": [
+        444,
+        330
+      ],
+      "frames": 1,
+      "sequence": [
+        4
+      ],
+      "fps": 9,
+      "display_scale": 0.3333333333333333
+    },
+    "rush": {
+      "path": "res://assets/illustrated/maid.png",
+      "size": [
+        444,
+        330
+      ],
+      "frames": 1,
+      "sequence": [
+        5
+      ],
+      "fps": 9,
+      "display_scale": 0.3333333333333333
+    },
+    "cast": {
+      "path": "res://assets/illustrated/maid.png",
+      "size": [
+        444,
+        330
+      ],
+      "frames": 1,
+      "sequence": [
+        4
+      ],
+      "fps": 9,
+      "display_scale": 0.3333333333333333
+    },
+    "attack": {
+      "path": "res://assets/illustrated/maid.png",
+      "size": [
+        444,
+        330
+      ],
+      "frames": 1,
+      "sequence": [
+        3
+      ],
+      "fps": 9,
+      "display_scale": 0.3333333333333333
+    },
+    "hurt": {
+      "path": "res://assets/illustrated/maid.png",
+      "size": [
+        444,
+        330
+      ],
+      "frames": 1,
+      "sequence": [
+        0
+      ],
+      "fps": 9,
+      "display_scale": 0.3333333333333333
+    },
+    "death": {
+      "path": "res://assets/illustrated/maid.png",
+      "size": [
+        444,
+        330
+      ],
+      "frames": 1,
+      "sequence": [
+        0
+      ],
+      "fps": 9,
+      "display_scale": 0.3333333333333333
+    }
+  },
+  "foam": {
+    "idle": {
+      "path": "res://assets/illustrated/foam.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        0
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "move": {
+      "path": "res://assets/illustrated/foam.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 2,
+      "sequence": [
+        0,
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "cast": {
+      "path": "res://assets/illustrated/foam.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        0
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "attack": {
+      "path": "res://assets/illustrated/foam.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "hurt": {
+      "path": "res://assets/illustrated/foam.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "death": {
+      "path": "res://assets/illustrated/foam.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    }
+  },
+  "kelp": {
+    "idle": {
+      "path": "res://assets/illustrated/kelp.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        0
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "move": {
+      "path": "res://assets/illustrated/kelp.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 2,
+      "sequence": [
+        0,
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "cast": {
+      "path": "res://assets/illustrated/kelp.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        0
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "attack": {
+      "path": "res://assets/illustrated/kelp.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "hurt": {
+      "path": "res://assets/illustrated/kelp.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "death": {
+      "path": "res://assets/illustrated/kelp.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    }
+  },
+  "crab": {
+    "idle": {
+      "path": "res://assets/illustrated/crab.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        0
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "move": {
+      "path": "res://assets/illustrated/crab.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 2,
+      "sequence": [
+        0,
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "cast": {
+      "path": "res://assets/illustrated/crab.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        0
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "attack": {
+      "path": "res://assets/illustrated/crab.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "hurt": {
+      "path": "res://assets/illustrated/crab.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "death": {
+      "path": "res://assets/illustrated/crab.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    }
+  },
+  "elite": {
+    "idle": {
+      "path": "res://assets/illustrated/elite.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        0
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "move": {
+      "path": "res://assets/illustrated/elite.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 2,
+      "sequence": [
+        0,
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "cast": {
+      "path": "res://assets/illustrated/elite.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        0
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "attack": {
+      "path": "res://assets/illustrated/elite.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "hurt": {
+      "path": "res://assets/illustrated/elite.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    },
+    "death": {
+      "path": "res://assets/illustrated/elite.png",
+      "size": [
+        324,
+        174
+      ],
+      "frames": 1,
+      "sequence": [
+        1
+      ],
+      "fps": 4,
+      "display_scale": 0.3333333333333333
+    }
+  },
+  "duchess": {
+    "patrol": {
+      "size": [
+        303,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess1.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "hurt": {
+      "size": [
+        260,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess5.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "ritual": {
+      "size": [
+        252,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess3.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "bats": {
+      "size": [
+        252,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess3.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "orb": {
+      "size": [
+        252,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess3.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "idle": {
+      "size": [
+        227,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess0.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "attack": {
+      "size": [
+        392,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess2.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "rush": {
+      "size": [
+        379,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess4.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "move": {
+      "size": [
+        303,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess1.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "fall": {
+      "size": [
+        392,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess2.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "sweep": {
+      "size": [
+        392,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess2.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "chase": {
+      "size": [
+        303,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess1.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "death": {
+      "size": [
+        260,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess5.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    },
+    "cast": {
+      "size": [
+        252,
+        280
+      ],
+      "path": "res://assets/castle/painted/duchess3.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3678571428571429
+    }
+  },
+  "bat": {
+    "patrol": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "hurt": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "ritual": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "bats": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "orb": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "idle": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "attack": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "rush": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "move": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "fall": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "sweep": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "chase": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "death": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    },
+    "cast": {
+      "size": [
+        462,
+        280
+      ],
+      "path": "res://assets/castle/painted/bat.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.11428571428571428
+    }
+  },
+  "retainer": {
+    "patrol": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "hurt": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "ritual": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "bats": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "orb": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "idle": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "attack": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "rush": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "move": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "fall": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "sweep": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "chase": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "death": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    },
+    "cast": {
+      "size": [
+        255,
+        280
+      ],
+      "path": "res://assets/castle/painted/retainer.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.15357142857142858
+    }
+  },
+  "hound": {
+    "patrol": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "hurt": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "ritual": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "bats": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "orb": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "idle": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "attack": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "rush": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "move": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "fall": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "sweep": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "chase": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "death": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    },
+    "cast": {
+      "size": [
+        387,
+        280
+      ],
+      "path": "res://assets/castle/painted/hound.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1357142857142857
+    }
+  },
+  "raven": {
+    "patrol": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "hurt": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "ritual": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "bats": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "orb": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "idle": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "attack": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "rush": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "move": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "fall": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "sweep": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "chase": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "death": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    },
+    "cast": {
+      "size": [
+        365,
+        280
+      ],
+      "path": "res://assets/castle/painted/raven.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.125
+    }
+  },
+  "guard": {
+    "patrol": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "hurt": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "ritual": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "bats": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "orb": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "idle": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "attack": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "rush": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "move": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "fall": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "sweep": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "chase": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "death": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    },
+    "cast": {
+      "size": [
+        291,
+        280
+      ],
+      "path": "res://assets/castle/painted/guard.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    }
+  },
+  "warlock": {
+    "patrol": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "hurt": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "ritual": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "bats": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "orb": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "idle": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "attack": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "rush": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "move": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "fall": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "sweep": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "chase": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "death": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    },
+    "cast": {
+      "size": [
+        270,
+        280
+      ],
+      "path": "res://assets/castle/painted/warlock.png",
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.18571428571428572
+    }
+  },
+  "moss": {
+    "idle": {
+      "path": "res://assets/emerald/moss.png",
+      "size": [
+        201,
+        160
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    }
+  },
+  "moth": {
+    "idle": {
+      "path": "res://assets/emerald/moth.png",
+      "size": [
+        179,
+        160
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.25
+    }
+  },
+  "vine": {
+    "idle": {
+      "path": "res://assets/emerald/vine.png",
+      "size": [
+        167,
+        160
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.34375
+    }
+  },
+  "cat": {
+    "idle": {
+      "path": "res://assets/emerald/cat_idle.png",
+      "size": [
+        169,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.38095238095238093
+    },
+    "move": {
+      "path": "res://assets/emerald/cat_run.png",
+      "size": [
+        229,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.38095238095238093
+    },
+    "hurt": {
+      "path": "res://assets/emerald/cat_wind.png",
+      "size": [
+        283,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.38095238095238093
+    },
+    "death": {
+      "path": "res://assets/emerald/cat_wind.png",
+      "size": [
+        283,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.38095238095238093
+    },
+    "windup": {
+      "path": "res://assets/emerald/cat_wind.png",
+      "size": [
+        283,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.38095238095238093
+    },
+    "tail": {
+      "path": "res://assets/emerald/cat_tail.png",
+      "size": [
+        300,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3333333333333333
+    },
+    "shield": {
+      "path": "res://assets/emerald/cat_guard.png",
+      "size": [
+        173,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.38095238095238093
+    },
+    "roar": {
+      "path": "res://assets/emerald/cat_roar.png",
+      "size": [
+        264,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.38095238095238093
+    }
+  },
+  "book": {
+    "idle": {
+      "path": "res://assets/academy/book.png",
+      "size": [
+        185,
+        160
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2
+    }
+  },
+  "spark": {
+    "idle": {
+      "path": "res://assets/academy/spark.png",
+      "size": [
+        196,
+        160
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.225
+    }
+  },
+  "golem": {
+    "idle": {
+      "path": "res://assets/academy/golem.png",
+      "size": [
+        125,
+        160
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3625
+    }
+  },
+  "dean": {
+    "idle": {
+      "path": "res://assets/academy/idle.png",
+      "size": [
+        133,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3888888888888889
+    },
+    "open": {
+      "path": "res://assets/academy/open.png",
+      "size": [
+        157,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3888888888888889
+    },
+    "fan": {
+      "path": "res://assets/academy/fan.png",
+      "size": [
+        246,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3888888888888889
+    },
+    "sigil": {
+      "path": "res://assets/academy/sigil.png",
+      "size": [
+        199,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3888888888888889
+    },
+    "lamp": {
+      "path": "res://assets/academy/lamp.png",
+      "size": [
+        197,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3888888888888889
+    },
+    "hurt": {
+      "path": "res://assets/academy/hurt.png",
+      "size": [
+        188,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3888888888888889
+    },
+    "death": {
+      "path": "res://assets/academy/hurt.png",
+      "size": [
+        188,
+        252
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.3888888888888889
+    }
+  },
+  "probe": {
+    "idle": {
+      "path": "res://assets/lab/probe.png",
+      "size": [
+        180,
+        160
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.2125
+    }
+  },
+  "gel": {
+    "idle": {
+      "path": "res://assets/lab/gel.png",
+      "size": [
+        261,
+        160
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.1875
+    }
+  },
+  "warden": {
+    "idle": {
+      "path": "res://assets/lab/warden.png",
+      "size": [
+        190,
+        160
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.33125
+    }
+  },
+  "flash": {
+    "idle": {
+      "path": "res://assets/lab/flash_idle.png",
+      "size": [
+        86,
+        160
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.35625
+    },
+    "laugh": {
+      "path": "res://assets/lab/flash_laugh.png",
+      "size": [
+        111,
+        160
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.325
+    }
+  },
+  "bean": {
+    "idle": {
+      "path": "res://assets/lab/bean_idle.png",
+      "size": [
+        129,
+        250
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.388
+    },
+    "cube": {
+      "path": "res://assets/lab/bean_cube.png",
+      "size": [
+        231,
+        250
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.388
+    },
+    "pulse": {
+      "path": "res://assets/lab/bean_pad.png",
+      "size": [
+        175,
+        250
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.388
+    },
+    "pad": {
+      "path": "res://assets/lab/bean_pad.png",
+      "size": [
+        175,
+        250
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.388
+    }
+  },
+  "cloud": {
+    "idle": {
+      "path": "res://assets/lab/cloud_idle.png",
+      "size": [
+        135,
+        250
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.388
+    },
+    "cube": {
+      "path": "res://assets/lab/cloud_cube.png",
+      "size": [
+        216,
+        250
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.388
+    },
+    "pulse": {
+      "path": "res://assets/lab/cloud_pad.png",
+      "size": [
+        247,
+        250
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.388
+    },
+    "pad": {
+      "path": "res://assets/lab/cloud_pad.png",
+      "size": [
+        247,
+        250
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.388
+    }
+  },
+  "bloom": {
+    "idle": {
+      "path": "res://assets/sun/bloom.png",
+      "size": [
+        126,
+        108
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.32407407407407407
+    },
+    "attack": {
+      "path": "res://assets/sun/bloom_hit.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        148,
+        96
+      ],
+      "display_scale": 0.35000000000000003
+    },
+    "hurt": {
+      "path": "res://assets/sun/bloom_fall.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        128,
+        96
+      ],
+      "display_scale": 0.284375
+    },
+    "death": {
+      "path": "res://assets/sun/bloom_fall.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        128,
+        96
+      ],
+      "display_scale": 0.24791666666666667
+    }
+  },
+  "wisp": {
+    "idle": {
+      "path": "res://assets/sun/wisp.png",
+      "size": [
+        118,
+        108
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.25925925925925924
+    },
+    "attack": {
+      "path": "res://assets/sun/wisp_hit.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        143,
+        96
+      ],
+      "display_scale": 0.27999999999999997
+    },
+    "hurt": {
+      "path": "res://assets/sun/wisp_fall.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        144,
+        96
+      ],
+      "display_scale": 0.2275
+    },
+    "death": {
+      "path": "res://assets/sun/wisp_fall.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        144,
+        96
+      ],
+      "display_scale": 0.19833333333333336
+    }
+  },
+  "idol": {
+    "idle": {
+      "path": "res://assets/sun/idol.png",
+      "size": [
+        125,
+        108
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.46296296296296297
+    },
+    "attack": {
+      "path": "res://assets/sun/idol_hit.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        130,
+        96
+      ],
+      "display_scale": 0.5
+    },
+    "hurt": {
+      "path": "res://assets/sun/idol_fall.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        127,
+        96
+      ],
+      "display_scale": 0.40625
+    },
+    "death": {
+      "path": "res://assets/sun/idol_fall.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        127,
+        96
+      ],
+      "display_scale": 0.3541666666666667
+    }
+  },
+  "aegis": {
+    "idle": {
+      "path": "res://assets/sun/aegis.png",
+      "size": [
+        118,
+        108
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.49074074074074076
+    },
+    "attack": {
+      "path": "res://assets/sun/aegis_hit.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        135,
+        96
+      ],
+      "display_scale": 0.5299999999999999
+    },
+    "hurt": {
+      "path": "res://assets/sun/aegis_fall.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        129,
+        96
+      ],
+      "display_scale": 0.43062500000000004
+    },
+    "death": {
+      "path": "res://assets/sun/aegis_fall.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        129,
+        96
+      ],
+      "display_scale": 0.3754166666666667
+    }
+  },
+  "lancer": {
+    "idle": {
+      "path": "res://assets/sun/lancer.png",
+      "size": [
+        140,
+        108
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.48148148148148145
+    },
+    "attack": {
+      "path": "res://assets/sun/lancer_hit.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        152,
+        96
+      ],
+      "display_scale": 0.52
+    },
+    "hurt": {
+      "path": "res://assets/sun/lancer_fall.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        152,
+        96
+      ],
+      "display_scale": 0.42250000000000004
+    },
+    "death": {
+      "path": "res://assets/sun/lancer_fall.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        152,
+        96
+      ],
+      "display_scale": 0.36833333333333335
+    }
+  },
+  "cantor": {
+    "idle": {
+      "path": "res://assets/sun/cantor.png",
+      "size": [
+        102,
+        108
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.49074074074074076
+    },
+    "attack": {
+      "path": "res://assets/sun/cantor_hit.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        112,
+        96
+      ],
+      "display_scale": 0.5299999999999999
+    },
+    "hurt": {
+      "path": "res://assets/sun/cantor_fall.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        122,
+        96
+      ],
+      "display_scale": 0.43062500000000004
+    },
+    "death": {
+      "path": "res://assets/sun/cantor_fall.png",
+      "frames": 1,
+      "fps": 1,
+      "size": [
+        122,
+        96
+      ],
+      "display_scale": 0.3754166666666667
+    }
+  },
+  "sol": {
+    "idle": {
+      "path": "res://assets/sun/ground.png",
+      "size": [
+        95,
+        152
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.5592105263157895
+    },
+    "cast": {
+      "path": "res://assets/sun/cast.png",
+      "size": [
+        138,
+        152
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.5592105263157895
+    },
+    "weak": {
+      "path": "res://assets/sun/weak.png",
+      "size": [
+        159,
+        152
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.5592105263157895
+    },
+    "rise": {
+      "path": "res://assets/sun/rise.png",
+      "size": [
+        130,
+        152
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.5592105263157895
+    },
+    "descend": {
+      "path": "res://assets/sun/descend.png",
+      "size": [
+        108,
+        152
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.5592105263157895
+    },
+    "hover": {
+      "path": "res://assets/sun/hover.png",
+      "size": [
+        121,
+        152
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.5592105263157895
+    },
+    "glide": {
+      "path": "res://assets/sun/glide.png",
+      "size": [
+        179,
+        152
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.5592105263157895
+    },
+    "aircast": {
+      "path": "res://assets/sun/aircast.png",
+      "size": [
+        169,
+        152
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.5592105263157895
+    },
+    "hurt": {
+      "path": "res://assets/sun/fallen.png",
+      "size": [
+        156,
+        152
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.5592105263157895
+    },
+    "death": {
+      "path": "res://assets/sun/fallen.png",
+      "size": [
+        156,
+        152
+      ],
+      "frames": 1,
+      "fps": 1,
+      "display_scale": 0.5592105263157895
+    }
+  }
+}

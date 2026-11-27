@@ -1,0 +1,33 @@
+[gd_resource type="TileSet" load_steps=9 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/emerald/turf.png" id="turf"]
+[ext_resource type="Texture2D" path="res://assets/emerald/branch.png" id="branch"]
+[ext_resource type="Texture2D" path="res://assets/emerald/arch.png" id="arch"]
+[ext_resource type="Texture2D" path="res://assets/emerald/stall.png" id="stall"]
+
+[sub_resource type="TileSetAtlasSource" id="atlas_turf"]
+texture = ExtResource("turf")
+texture_region_size = Vector2i(537, 200)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="atlas_branch"]
+texture = ExtResource("branch")
+texture_region_size = Vector2i(558, 200)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="atlas_arch"]
+texture = ExtResource("arch")
+texture_region_size = Vector2i(194, 200)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="atlas_stall"]
+texture = ExtResource("stall")
+texture_region_size = Vector2i(257, 200)
+0:0/0 = 0
+
+[resource]
+tile_size = Vector2i(32, 32)
+sources/0 = SubResource("atlas_turf")
+sources/1 = SubResource("atlas_branch")
+sources/2 = SubResource("atlas_arch")
+sources/3 = SubResource("atlas_stall")
